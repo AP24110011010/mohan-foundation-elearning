@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { Mail, Phone, MessageCircle, PhoneCall } from 'lucide-react';
 
 function IconFacebook() {
   return (
@@ -103,7 +104,7 @@ export default function FooterSection() {
       {/* Top Gradient Line */}
       <div className="absolute top-0 left-0 w-full h-[4px] bg-gradient-to-r from-[#5B2333] via-[#D93A43] to-[#A23B4B] z-20" />
 
-      <div className="container-fluid max-w-[1440px] mx-auto px-6 py-12 lg:py-16 relative z-10">
+      <div className="container-fluid max-w-[1440px] mx-auto px-6 py-12 lg:pb-16 lg:pt-12 relative z-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1.2fr_1.8fr] gap-10 lg:gap-8">
           
           {/* Column 1: Brand */}
@@ -195,6 +196,49 @@ export default function FooterSection() {
               ))}
             </ul>
           </div>
+
+        </div>
+      </div>
+
+      {/* Compact Premium Contact Strip */}
+      <div className="container-fluid max-w-[1440px] mx-auto px-6 pb-16 relative z-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
+          
+          {/* Email Card */}
+          <a href="mailto:elearning@mohanfoundation.org" className="bg-white rounded-[16px] p-4 lg:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_25px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center border border-gray-100 group">
+            <div className="w-10 h-10 bg-[#D93A43]/5 text-[#D93A43] group-hover:bg-[#D93A43] group-hover:text-white transition-colors duration-300 rounded-full flex items-center justify-center mb-3">
+              <Mail className="w-5 h-5" strokeWidth={2} />
+            </div>
+            <h4 className="text-[11px] font-bold text-gray-400 uppercase tracking-[0.15em] mb-1">Email Us</h4>
+            <span className="text-[14px] xl:text-[15px] font-semibold text-[#1E2548] group-hover:text-[#D93A43] transition-colors break-all">elearning@mohanfoundation.org</span>
+          </a>
+
+          {/* Call Us Card */}
+          <a href="tel:+916374773957" className="bg-white rounded-[16px] p-4 lg:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_25px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center border border-gray-100 group">
+            <div className="w-10 h-10 bg-[#D93A43]/5 text-[#D93A43] group-hover:bg-[#D93A43] group-hover:text-white transition-colors duration-300 rounded-full flex items-center justify-center mb-3">
+              <Phone className="w-5 h-5" strokeWidth={2} />
+            </div>
+            <h4 className="text-[11px] font-bold text-gray-400 uppercase tracking-[0.15em] mb-1">Call Us</h4>
+            <span className="text-[15px] xl:text-[16px] font-semibold text-[#1E2548] group-hover:text-[#D93A43] transition-colors">+91 63747 73957</span>
+          </a>
+
+          {/* WhatsApp Card */}
+          <a href="https://wa.me/919677202908" target="_blank" rel="noopener noreferrer" className="bg-white rounded-[16px] p-4 lg:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_25px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center border border-gray-100 group">
+            <div className="w-10 h-10 bg-[#D93A43]/5 text-[#D93A43] group-hover:bg-[#D93A43] group-hover:text-white transition-colors duration-300 rounded-full flex items-center justify-center mb-3">
+              <MessageCircle className="w-5 h-5" strokeWidth={2} />
+            </div>
+            <h4 className="text-[11px] font-bold text-gray-400 uppercase tracking-[0.15em] mb-1">WhatsApp</h4>
+            <span className="text-[15px] xl:text-[16px] font-semibold text-[#1E2548] group-hover:text-[#D93A43] transition-colors">+91 96772 02908</span>
+          </a>
+
+          {/* Toll Free Card */}
+          <a href="tel:18001037100" className="bg-white rounded-[16px] p-4 lg:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_25px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center border border-gray-100 group">
+            <div className="w-10 h-10 bg-[#D93A43]/5 text-[#D93A43] group-hover:bg-[#D93A43] group-hover:text-white transition-colors duration-300 rounded-full flex items-center justify-center mb-3">
+              <PhoneCall className="w-5 h-5" strokeWidth={2} />
+            </div>
+            <h4 className="text-[11px] font-bold text-gray-400 uppercase tracking-[0.15em] mb-1">Toll Free</h4>
+            <span className="text-[15px] xl:text-[16px] font-semibold text-[#1E2548] group-hover:text-[#D93A43] transition-colors">1800-103-7100</span>
+          </a>
 
         </div>
       </div>
